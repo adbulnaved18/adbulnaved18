@@ -17,8 +17,33 @@
 
 ### Up close
 
-<a href="https://github.com/adbulnaved18/AQ-BCCNet"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=0&r=AQ-BCCNet&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=0&r=AQ-BCCNet&mode=dark&v=2026-11-11" width="49%" alt="AQ-BCCNet: Quantum CNN (QCNN) based blood cell classification system for neutrophil detection. Includes data preprocessing, balanced sampling, quantum feature extraction, classification, and performance evaluation using accuracy, precision, recall, and F1-score." /></picture></a> <a href="https://github.com/adbulnaved18/authentication"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=1&r=authentication&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=1&r=authentication&mode=dark&v=2026-11-11" width="49%" alt="authentication: basic authentication page " /></picture></a>
-<a href="https://github.com/adbulnaved18/Base-forked"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=2&r=Base-forked&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=2&r=Base-forked&mode=dark&v=2026-11-11" width="49%" alt="Base-forked: " /></picture></a> <a href="https://civicpulse-mofgil.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=3&r=CIVICPULSE&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=3&r=CIVICPULSE&mode=dark&v=2026-11-11" width="49%" alt="CIVICPULSE: One stop fix for all your Civic Issues" /></picture></a>
+<a href="https://github.com/adbulnaved18/AQ-BCCNet">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=0&r=AQ-BCCNet&mode=light&v=2026-12-30" />
+    <img src="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=0&r=AQ-BCCNet&mode=dark&v=2026-12-30" width="49%" alt="AQ-BCCNet: Quantum CNN (QCNN) based blood cell classification system for neutrophil detection." />
+  </picture>
+</a>
+
+<a href="https://github.com/adbulnaved18/Aayerah-Pharmaceuticals">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=1&r=Aayerah-Pharmaceuticals&mode=light&v=2026-12-30" />
+    <img src="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=1&r=Aayerah-Pharmaceuticals&mode=dark&v=2026-12-30" width="49%" alt="Aayerah Pharmaceuticals: Pharmaceutical e-commerce platform." />
+  </picture>
+</a>
+
+<a href="https://github.com/adbulnaved18/Pashu-Drishti">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=2&r=Pashu-Drishti&mode=light&v=2026-12-30" />
+    <img src="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=2&r=Pashu-Drishti&mode=dark&v=2026-12-30" width="49%" alt="Pashu-Drishti: Stray animal population management and zoonotic risk surveillance system." />
+  </picture>
+</a>
+
+<a href="https://civicpulse-mofgil.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=3&r=CIVICPULSE&mode=light&v=2026-12-30" />
+    <img src="https://www.gitskins.com/api/section/map-card?username=adbulnaved18&i=3&r=CIVICPULSE&mode=dark&v=2026-12-30" width="49%" alt="CIVICPULSE: One stop fix for all your Civic Issues." />
+  </picture>
+</a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=adbulnaved18&mode=light&v=2026-11-11" />
